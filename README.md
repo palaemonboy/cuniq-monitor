@@ -48,16 +48,14 @@ Features a centered balance card on the top row, with data usage cards arranged 
 
 ### Installation
 
-1. **Set Up Scriptable Folder**
-   - Open the **Files** app on your iOS device
-   - Navigate to **iCloud Drive**
-   - Create a folder named `Scriptable` if it doesn't exist
+1. **Create New Script in Scriptable**
+   - Open the **Scriptable** app on your iOS device
+   - Tap the **"+"** icon in the top-right corner to create a new script
+   - Name it `CUniq Usage` (or any name you prefer)
+   - Copy and paste the code from `cuniq_usage.js` into the script editor
+   - Tap **Done** to save
 
-2. **Download the Script**
-   - Download `cuniq_usage.js` from this repository
-   - Save it to the `Scriptable` folder in iCloud Drive
-
-3. **Get Your Encrypted Credentials**
+2. **Get Your Encrypted Credentials**
    
    ![How to Get Credentials](Snipaste_2025-10-01_14-40-28.png)
    
@@ -73,9 +71,9 @@ Features a centered balance card on the top row, with data usage cards arranged 
      - The username will be your email with quotes like `"11@gmail.com"`
      - The password will be a long encrypted string like `"Yz6A9qzT7QMRyqDsu7rbE3..."`
 
-4. **Configure Your Credentials**
-   - Open the script in Scriptable app
-   - Locate the `LOGIN_CREDENTIALS` section (lines 10-15):
+3. **Configure Your Credentials**
+   - In the Scriptable app, open the script you just created
+   - Locate the `LOGIN_CREDENTIALS` section (around lines 10-15):
    ```javascript
    const LOGIN_CREDENTIALS = {
      username: "your_email@example.com",  // Replace with your CUniq username
@@ -85,18 +83,19 @@ Features a centered balance card on the top row, with data usage cards arranged 
    }
    ```
    - Replace `username` and `password` with the values you copied from the Network payload
+   - Tap **Done** to save the changes
 
-5. **Add Widget to Home Screen**
+4. **Add Widget to Home Screen**
    - Long-press on your home screen to enter edit mode
    - Tap the **"+"** icon in the top-left corner
    - Search for **Scriptable**
    - Choose your desired widget size (Small, Medium, or Large)
    - Tap **Add Widget**
 
-6. **Configure the Widget**
+5. **Configure the Widget**
    - Long-press the newly added widget
    - Tap **"Edit Widget"**
-   - Set the **Script** to `cuniq_usage`
+   - Set the **Script** to `CUniq Usage` (or the name you gave your script)
    - Optionally set **When Interacting** to `Run Script`
    - Tap outside to save
 
